@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Luke\\Desktop\\Assignment1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F6E53EFD-E4F4-4E9C-AEC3-CF3AC68F7416}|Assignment1\\Assignment1.csproj|c:\\users\\luke\\desktop\\assignment1\\assignment1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6E53EFD-E4F4-4E9C-AEC3-CF3AC68F7416}|Assignment1\\Assignment1.csproj|solutionrelative:assignment1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6E53EFD-E4F4-4E9C-AEC3-CF3AC68F7416}|Assignment1\\Assignment1.csproj|C:\\Users\\Luke\\Desktop\\Assignment1\\assignment1\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F6E53EFD-E4F4-4E9C-AEC3-CF3AC68F7416}|Assignment1\\Assignment1.csproj|solutionrelative:assignment1\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6E53EFD-E4F4-4E9C-AEC3-CF3AC68F7416}|Assignment1\\Assignment1.csproj|C:\\Users\\Luke\\Desktop\\Assignment1\\assignment1\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F6E53EFD-E4F4-4E9C-AEC3-CF3AC68F7416}|Assignment1\\Assignment1.csproj|solutionrelative:assignment1\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6E53EFD-E4F4-4E9C-AEC3-CF3AC68F7416}|Assignment1\\Assignment1.csproj|C:\\Users\\Luke\\Desktop\\Assignment1\\assignment1\\forms\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6E53EFD-E4F4-4E9C-AEC3-CF3AC68F7416}|Assignment1\\Assignment1.csproj|solutionrelative:assignment1\\forms\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6E53EFD-E4F4-4E9C-AEC3-CF3AC68F7416}|Assignment1\\Assignment1.csproj|C:\\Users\\Luke\\Desktop\\Assignment1\\assignment1\\forms\\addtaskform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6E53EFD-E4F4-4E9C-AEC3-CF3AC68F7416}|Assignment1\\Assignment1.csproj|solutionrelative:assignment1\\forms\\addtaskform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6E53EFD-E4F4-4E9C-AEC3-CF3AC68F7416}|Assignment1\\Assignment1.csproj|C:\\Users\\Luke\\Desktop\\Assignment1\\assignment1\\forms\\addtaskform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F6E53EFD-E4F4-4E9C-AEC3-CF3AC68F7416}|Assignment1\\Assignment1.csproj|solutionrelative:assignment1\\forms\\addtaskform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6E53EFD-E4F4-4E9C-AEC3-CF3AC68F7416}|Assignment1\\Assignment1.csproj|C:\\Users\\Luke\\Desktop\\Assignment1\\assignment1\\forms\\taskform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F6E53EFD-E4F4-4E9C-AEC3-CF3AC68F7416}|Assignment1\\Assignment1.csproj|solutionrelative:assignment1\\forms\\taskform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6E53EFD-E4F4-4E9C-AEC3-CF3AC68F7416}|Assignment1\\Assignment1.csproj|C:\\Users\\Luke\\Desktop\\Assignment1\\assignment1\\forms\\taskform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6E53EFD-E4F4-4E9C-AEC3-CF3AC68F7416}|Assignment1\\Assignment1.csproj|solutionrelative:assignment1\\forms\\taskform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6E53EFD-E4F4-4E9C-AEC3-CF3AC68F7416}|Assignment1\\Assignment1.csproj|C:\\Users\\Luke\\Desktop\\Assignment1\\assignment1\\forms\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F6E53EFD-E4F4-4E9C-AEC3-CF3AC68F7416}|Assignment1\\Assignment1.csproj|solutionrelative:assignment1\\forms\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6E53EFD-E4F4-4E9C-AEC3-CF3AC68F7416}|Assignment1\\Assignment1.csproj|C:\\Users\\Luke\\Desktop\\Assignment1\\assignment1\\forms\\dashboardform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6E53EFD-E4F4-4E9C-AEC3-CF3AC68F7416}|Assignment1\\Assignment1.csproj|solutionrelative:assignment1\\forms\\dashboardform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Luke\\Desktop\\Assignment1\\Assignment1\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment1\\Program.cs",
+              "ToolTip": "C:\\Users\\Luke\\Desktop\\Assignment1\\Assignment1\\Program.cs",
+              "RelativeToolTip": "Assignment1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T03:49:43.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\Luke\\Desktop\\Assignment1\\Assignment1\\App.config",
+              "RelativeDocumentMoniker": "Assignment1\\App.config",
+              "ToolTip": "C:\\Users\\Luke\\Desktop\\Assignment1\\Assignment1\\App.config",
+              "RelativeToolTip": "Assignment1\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-24T03:51:37.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\Luke\\Desktop\\Assignment1\\Assignment1\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "Assignment1\\Forms\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\Luke\\Desktop\\Assignment1\\Assignment1\\Forms\\LoginForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "Assignment1\\Forms\\LoginForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T03:46:13.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Luke\\Desktop\\Assignment1\\Assignment1\\Forms\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "Assignment1\\Forms\\LoginForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Luke\\Desktop\\Assignment1\\Assignment1\\Forms\\LoginForm.Designer.cs",
+              "RelativeToolTip": "Assignment1\\Forms\\LoginForm.Designer.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAASwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T03:45:28.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddTaskForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Luke\\Desktop\\Assignment1\\Assignment1\\Forms\\AddTaskForm.Designer.cs",
+              "RelativeDocumentMoniker": "Assignment1\\Forms\\AddTaskForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Luke\\Desktop\\Assignment1\\Assignment1\\Forms\\AddTaskForm.Designer.cs",
+              "RelativeToolTip": "Assignment1\\Forms\\AddTaskForm.Designer.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAcwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T03:47:44.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddTaskForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\Luke\\Desktop\\Assignment1\\Assignment1\\Forms\\AddTaskForm.cs",
+              "RelativeDocumentMoniker": "Assignment1\\Forms\\AddTaskForm.cs",
+              "ToolTip": "C:\\Users\\Luke\\Desktop\\Assignment1\\Assignment1\\Forms\\AddTaskForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "Assignment1\\Forms\\AddTaskForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T03:48:49.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TaskForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\Luke\\Desktop\\Assignment1\\Assignment1\\Forms\\TaskForm.cs",
+              "RelativeDocumentMoniker": "Assignment1\\Forms\\TaskForm.cs",
+              "ToolTip": "C:\\Users\\Luke\\Desktop\\Assignment1\\Assignment1\\Forms\\TaskForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "Assignment1\\Forms\\TaskForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T03:47:25.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TaskForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Luke\\Desktop\\Assignment1\\Assignment1\\Forms\\TaskForm.Designer.cs",
+              "RelativeDocumentMoniker": "Assignment1\\Forms\\TaskForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Luke\\Desktop\\Assignment1\\Assignment1\\Forms\\TaskForm.Designer.cs",
+              "RelativeToolTip": "Assignment1\\Forms\\TaskForm.Designer.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAkwCwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T03:47:17.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DashboardForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\Luke\\Desktop\\Assignment1\\Assignment1\\Forms\\DashboardForm.cs",
+              "RelativeDocumentMoniker": "Assignment1\\Forms\\DashboardForm.cs",
+              "ToolTip": "C:\\Users\\Luke\\Desktop\\Assignment1\\Assignment1\\Forms\\DashboardForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "Assignment1\\Forms\\DashboardForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T03:46:57.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DashboardForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Luke\\Desktop\\Assignment1\\Assignment1\\Forms\\DashboardForm.Designer.cs",
+              "RelativeDocumentMoniker": "Assignment1\\Forms\\DashboardForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Luke\\Desktop\\Assignment1\\Assignment1\\Forms\\DashboardForm.Designer.cs",
+              "RelativeToolTip": "Assignment1\\Forms\\DashboardForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T03:46:40.763Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

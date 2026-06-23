@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Ticket Booking System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Notification Toast -->
+    <div id="notification" class="notification hidden"></div>
+
+    <!-- Header -->
+    <header id="app-header" class="header hidden">
+        <div class="header-container">
+            <h1 class="app-title">🚌 Bus Ticket Booking</h1>
+            <div class="header-right">
+                <span id="user-info" class="user-info"></span>
+                <button id="logout-btn" class="btn btn-secondary btn-sm">Logout</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Landing Page -->
+        <section id="landing-page" class="page active">
+            <div class="landing-container">
+                <div class="landing-hero">
+                    <h1 class="hero-title">🚌 Welcome to Bus Booking</h1>
+                    <p class="hero-subtitle">Book your bus tickets easily and conveniently</p>
+                </div>
+                <div class="landing-actions">
+                    <button id="go-to-login" class="btn btn-primary btn-lg">Login</button>
+                    <button id="go-to-register" class="btn btn-outline btn-lg">Register</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Registration Page -->
+        <section id="registration-page" class="page">
+            <div class="form-container">
+                <h2>Create Account</h2>
+                <form id="register-form" class="form">
+                    <div class="form-group">
+                        <label class="form-label">Username</label>
+                        <input type="text" id="reg-username" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Email</label>
+                        <input type="email" id="reg-email" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Password</label>
+                        <input type="password" id="reg-password" class="form-control" required minlength="6">
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full-width">Register</button>
+                    <button type="button" id="back-to-landing" class="btn btn-outline btn-full-width">Back</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Login Page -->
+        <section id="login-page" class="page">
+            <div class="form-container">
+                <h2>Login</h2>
+                <form id="login-form" class="form">
+                    <div class="form-group">
+                        <label class="form-label">Username</label>
+                        <input type="text" id="login-username" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Password</label>
+                        <input type="password" id="login-password" class="form-control" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full-width">Login</button>
+                    <button type="button" id="back-to-landing-login" class="btn btn-outline btn-full-width">Back</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- User Dashboard -->
+        <section id="user-dashboard" class="page">
+            <div class="dashboard-header">
+                <h2>Available Bus Routes</h2>
+                <button id="view-my-bookings" class="btn btn-primary">My Bookings</button>
+            </div>
+            <div id="routes-container" class="routes-grid"></div>
+        </section>
+
+        <!-- Route Details Page -->
+        <section id="route-details-page" class="page">
+            <button id="back-to-dashboard" class="btn btn-secondary mb-16">← Back to Routes</button>
+            <div id="route-details-content" class="route-details"></div>
+        </section>
+
+        <!-- My Bookings Page -->
+        <section id="my-bookings-page" class="page">
+            <button id="back-to-dashboard-bookings" class="btn btn-secondary mb-16">← Back to Routes</button>
+            <h2>My Bookings</h2>
+            <div id="my-bookings-content" class="bookings-list"></div>
+        </section>
+
+        <!-- Admin Dashboard -->
+        <section id="admin-dashboard" class="page">
+            <div class="admin-nav">
+                <button id="manage-routes-btn" class="btn btn-primary">Manage Routes</button>
+                <button id="view-reports-btn" class="btn btn-secondary">Booking Reports</button>
+            </div>
+            <div id="admin-content"></div>
+        </section>
+
+        <!-- Admin Route Management -->
+        <section id="admin-routes-page" class="page">
+            <button id="back-to-admin" class="btn btn-secondary mb-16">← Back to Dashboard</button>
+            <div class="section-header">
+                <h2>Route Management</h2>
+                <button id="create-route-btn" class="btn btn-primary">Create New Route</button>
+            </div>
+            <div id="routes-list-admin" class="routes-list"></div>
+        </section>
+
+        <!-- Create/Edit Route Page -->
+        <section id="create-route-page" class="page">
+            <button id="back-to-routes-admin" class="btn btn-secondary mb-16">← Back to Routes</button>
+            <h2 id="route-form-title">Create New Route</h2>
+            <form id="route-form" class="form">
+                <input type="hidden" id="route-id">
+                <div class="form-group">
+                    <label class="form-label">Route Title</label>
+                    <input type="text" id="route-title" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Route Description</label>
+                    <textarea id="route-description" class="form-control" rows="3" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Time Slots</label>
+                    <div id="time-slots-container"></div>
+                    <button type="button" id="add-time-slot" class="btn btn-secondary btn-sm">+ Add Time Slot</button>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full-width">Save Route</button>
+            </form>
+        </section>
+
+        <!-- Admin Reports Page -->
+        <section id="admin-reports-page" class="page">
+            <button id="back-to-admin-reports" class="btn btn-secondary mb-16">← Back to Dashboard</button>
+            <h2>Booking Reports &amp; Statistics</h2>
+            
+            <div class="stats-container">
+                <div class="stat-card">
+                    <div class="stat-value" id="total-bookings">0</div>
+                    <div class="stat-label">Total Bookings</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="total-routes">0</div>
+                    <div class="stat-label">Total Routes</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="most-booked-route">-</div>
+                    <div class="stat-label">Most Booked Route</div>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <h3>Bookings by Route</h3>
+                <canvas id="bookings-chart"></canvas>
+            </div>
+
+            <div class="bookings-table-container">
+                <div class="table-header">
+                    <h3>All Bookings</h3>
+                    <div class="table-actions">
+                        <select id="filter-route" class="form-control">
+                            <option value="">All Routes</option>
+                        </select>
+                        <button id="export-csv" class="btn btn-secondary btn-sm">Export CSV</button>
+                    </div>
+                </div>
+                <div id="bookings-table"></div>
+            </div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

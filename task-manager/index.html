@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Left Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>Task Manager</h2>
+            </div>
+            <nav class="sidebar-nav">
+                <!-- Main Task Button -->
+                <button class="nav-button active" onclick="showDashboard()">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path>
+                    </svg>
+                    <span>Tasks</span>
+                </button>
+
+                <!-- Add more buttons here as needed -->
+            </nav>
+        </aside>
+
+        <!-- Right Content Area -->
+        <main class="content-area">
+            <!-- Dashboard View (4 Cards) -->
+            <div id="dashboard" class="dashboard">
+                <h1 class="page-title">Task Dashboard</h1>
+                <div class="cards-grid">
+                    <!-- New Task Card -->
+                    <div class="card card-orange" onclick="showTaskView('new')">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">New Task</h3>
+                        <p class="card-count" id="new-count">0</p>
+                    </div>
+
+                    <!-- In Progress Card -->
+                    <div class="card card-pink" onclick="showTaskView('progress')">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">In Progress</h3>
+                        <p class="card-count" id="progress-count">0</p>
+                    </div>
+
+                    <!-- Finished Card -->
+                    <div class="card card-green" onclick="showTaskView('finished')">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Finished</h3>
+                        <p class="card-count" id="finished-count">0</p>
+                    </div>
+
+                    <!-- All Task Card -->
+                    <div class="card card-blue" onclick="showTaskView('all')">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 6h16M4 10h16M4 14h16M4 18h16"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">All Task</h3>
+                        <p class="card-count" id="all-count">0</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Task View (List of Tasks) -->
+            <div id="task-view" class="task-view" style="display: none;">
+                <div class="task-view-header">
+                    <button class="back-button" onclick="showDashboard()">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M15 19l-7-7 7-7"></path>
+                        </svg>
+                        Back
+                    </button>
+                    <h1 class="page-title" id="task-view-title">New Task</h1>
+                    <button class="add-task-button" id="add-task-btn" onclick="showAddTaskDialog()">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 4v16m8-8H4"></path>
+                        </svg>
+                        Add Task
+                    </button>
+                </div>
+                <div class="task-list" id="task-list">
+                    <!-- Tasks will be dynamically added here -->
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Add Task Dialog -->
+    <div id="add-task-dialog" class="dialog-overlay" style="display: none;">
+        <div class="dialog">
+            <div class="dialog-header">
+                <h2>Add New Task</h2>
+                <button class="close-button" onclick="closeAddTaskDialog()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="dialog-body">
+                <label for="task-input" class="form-label">Task Description</label>
+                <textarea id="task-input" class="task-input" rows="3" placeholder="Enter task description..."></textarea>
+            </div>
+            <div class="dialog-footer">
+                <button class="btn btn--secondary" onclick="closeAddTaskDialog()">Cancel</button>
+                <button class="btn btn--primary" onclick="addTask()">Add Task</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

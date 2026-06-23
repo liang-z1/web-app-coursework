@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bus Booking System</title>
+    <style>
+        body { 
+            font-family: Arial; 
+            margin: 20px;
+            background: #f5f5f5;
+        }
+        .hidden { display: none; }
+        table { 
+            border-collapse: collapse; 
+            width: 100%;
+            background: white;
+        }
+        th, td { 
+            border: 1px solid black; 
+            padding: 8px;
+            text-align: left;
+        }
+        th { background-color: #ddd; }
+        input, textarea, select { 
+            padding: 5px;
+            border: 1px solid #999;
+        }
+        button {
+            padding: 8px 15px;
+            background: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+            margin: 5px;
+        }
+        .secondary-btn { background: #888; }
+        .danger-btn { background: #f44336; }
+        .notification {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            padding: 15px;
+            background: green;
+            color: white;
+            border: 2px solid darkgreen;
+        }
+        .error { background: red; border-color: darkred; }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div id="notification" class="notification hidden"></div>
+
+    <div id="app-header" class="hidden" style="background: #eee; padding: 10px; border-bottom: 2px solid black;">
+        <table width="100%">
+            <tr>
+                <td><h2>Bus Booking System</h2></td>
+                <td align="right">
+                    <span id="user-info"></span>
+                    <button id="logout-btn" class="secondary-btn">Logout</button>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div style="padding: 20px;">
+        <div id="landing-page" class="page" style="display: block;">
+            <center>
+                <h1>Bus Booking System</h1>
+                <p>Book your bus tickets online</p>
+                <hr>
+                <button id="go-to-login" style="font-size: 16px;">Login</button>
+                <button id="go-to-register" style="background: white; color: black; border: 2px solid #4CAF50;">Register</button>
+            </center>
+        </div>
+
+        <div id="registration-page" class="page hidden">
+            <h2>Register New Account</h2>
+            <hr>
+            <form id="register-form">
+                <table>
+                    <tr>
+                        <td>Username:</td>
+                        <td><input type="text" id="reg-username" size="30" required></td>
+                    </tr>
+                    <tr>
+                        <td>Email:</td>
+                        <td><input type="email" id="reg-email" size="30" required></td>
+                    </tr>
+                    <tr>
+                        <td>Password:</td>
+                        <td><input type="password" id="reg-password" size="30" required minlength="6"></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td>
+                            <button type="submit">Register</button>
+                            <button type="button" id="back-to-landing" class="secondary-btn">Back</button>
+                        </td>
+                    </tr>
+                </table>
+            </form>
+        </div>
+
+        <div id="login-page" class="page hidden">
+            <h2>Login</h2>
+            <hr>
+            <form id="login-form">
+                <table>
+                    <tr>
+                        <td>Username:</td>
+                        <td><input type="text" id="login-username" size="30" required></td>
+                    </tr>
+                    <tr>
+                        <td>Password:</td>
+                        <td><input type="password" id="login-password" size="30" required></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td>
+                            <button type="submit">Login</button>
+                            <button type="button" id="back-to-landing-login" class="secondary-btn">Back</button>
+                        </td>
+                    </tr>
+                </table>
+            </form>
+        </div>
+
+        <div id="user-dashboard" class="page hidden">
+            <h2>Available Bus Routes</h2>
+            <button id="view-my-bookings">My Bookings</button>
+            <hr>
+            <div id="routes-container"></div>
+        </div>
+
+        <div id="route-details-page" class="page hidden">
+            <button id="back-to-dashboard" class="secondary-btn">← Back</button>
+            <hr>
+            <div id="route-details-content"></div>
+        </div>
+
+        <div id="my-bookings-page" class="page hidden">
+            <button id="back-to-dashboard-bookings" class="secondary-btn">← Back</button>
+            <h2>My Bookings</h2>
+            <hr>
+            <div id="my-bookings-content"></div>
+        </div>
+
+        <div id="admin-dashboard" class="page hidden">
+            <h2>Admin Panel</h2>
+            <button id="manage-routes-btn">Manage Routes</button>
+            <button id="view-reports-btn" class="secondary-btn">Reports</button>
+            <hr>
+            <div id="admin-content"></div>
+        </div>
+
+        <div id="admin-routes-page" class="page hidden">
+            <button id="back-to-admin" class="secondary-btn">← Back</button>
+            <h2>Manage Routes</h2>
+            <button id="create-route-btn">+ New Route</button>
+            <hr>
+            <div id="routes-list-admin"></div>
+        </div>
+
+        <div id="create-route-page" class="page hidden">
+            <button id="back-to-routes-admin" class="secondary-btn">← Back</button>
+            <h2 id="route-form-title">Create Route</h2>
+            <hr>
+            <form id="route-form">
+                <input type="hidden" id="route-id">
+                <p><b>Route Title:</b><br>
+                <input type="text" id="route-title" size="50" required></p>
+                <p><b>Description:</b><br>
+                <textarea id="route-description" rows="3" cols="50" required></textarea></p>
+                <p><b>Time Slots:</b></p>
+                <div id="time-slots-container"></div>
+                <button type="button" id="add-time-slot" class="secondary-btn">+ Add Time</button>
+                <hr>
+                <button type="submit">Save Route</button>
+            </form>
+        </div>
+
+        <div id="admin-reports-page" class="page hidden">
+            <button id="back-to-admin-reports" class="secondary-btn">← Back</button>
+            <h2>Reports and Statistics</h2>
+            <hr>
+            <table border="1" width="100%" style="margin-bottom: 20px;">
+                <tr>
+                    <td align="center"><b>Total Bookings:</b><br><font size="5" id="total-bookings">0</font></td>
+                    <td align="center"><b>Total Routes:</b><br><font size="5" id="total-routes">0</font></td>
+                    <td align="center"><b>Most Booked:</b><br><font size="3" id="most-booked-route">-</font></td>
+                </tr>
+            </table>
+
+            <h3>Bookings Chart</h3>
+            <div style="background: white; padding: 15px; border: 1px solid black;">
+                <canvas id="bookings-chart" style="max-height: 300px;"></canvas>
+            </div>
+            <br>
+
+            <h3>All Bookings</h3>
+            Filter: <select id="filter-route">
+                <option value="">All Routes</option>
+            </select>
+            <button id="export-csv" class="secondary-btn">Export CSV</button>
+            <br><br>
+            <div id="bookings-table"></div>
+        </div>
+    </div>
+
+    <!-- javascript -->
+    <script src="app.js"></script>
+</body>
+</html>
